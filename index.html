@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viaje Gastronómico</title>    
+    <script src="./Js/functions.js" defer></script>
+    <script src="./Js/script.js" defer></script>
+    <link rel="stylesheet" href="./css/style-web.css">
+    
+</head>
+<body>
+    <div class="container">
+        <h1>Haga su Reserva</h1>
+        <h2>Restaurant "Tus Mejores Pastas"</h2>
+        <div class="formulario-contenedor">
+            <form id="formulario-reserva">
+                <div class="form-group">
+                    <label for="fecha">Fecha:</label>
+                    <input type="date" id="fecha" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="hora">Hora:</label>
+                    <select id="hora" required>
+                        <option value="">-- Seleccionar hora --</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="personas">Personas:</label>
+                    <select id="personas" required>
+                        <option value="">-- Seleccionar --</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input placeholder="Ingrese su Nombre" type="text" id="nombre" required>
+                </div>
+                
+                <button type="submit">Hacer Reserva</button>
+            </form>
+            
+            <div id="mensaje"></div>
+            
+            <div class="reservas">
+                <h2>Mis Reservas</h2>
+                <div id="lista-reservas"></div>
+            </div>
+        </div>
+    </div>
+        <div class="audio-container">
+            <audio id="miAudio" src="./img-others/05 - Puppy Love - Tommy Tallarico.mp3" controls loop preload="auto"></audio>
+    </div>
+
+</body>
+</html>
